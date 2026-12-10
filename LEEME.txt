@@ -1,0 +1,4 @@
+Asistencia IPUC - proyecto para generar el APK con GitHub Actions.
+Sube TODOS estos archivos sueltos a la raiz del repositorio (sin carpetas).
+El archivo .github/workflows/main.yml ya debe existir en el repositorio; main.yml (este) es una copia del mismo.
+La compilacion ordena sola los archivos en las carpetas www y assets.

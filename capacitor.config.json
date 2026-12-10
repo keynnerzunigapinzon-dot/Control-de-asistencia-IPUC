@@ -1,0 +1,7 @@
+{
+  "appId": "co.ipuc.asistencia",
+  "appName": "Asistencia IPUC",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#12306e"
+}
